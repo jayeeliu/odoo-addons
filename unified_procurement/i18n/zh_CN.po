@@ -1,0 +1,129 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* unified_procurement
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-06 00:00+0000\n"
+"PO-Revision-Date: 2026-02-06 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: unified_procurement
+#: model:ir.model,name:unified_procurement.model_sale_order
+msgid "Sales Order"
+msgstr "销售订单"
+
+#. module: unified_procurement
+#: model:ir.model,name:unified_procurement.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "销售订单行"
+
+#. module: unified_procurement
+#: model:ir.model,name:unified_procurement.model_purchase_order
+msgid "Purchase Order"
+msgstr "采购订单"
+
+#. module: unified_procurement
+#: model:ir.model,name:unified_procurement.model_import_requirement_wizard
+msgid "Import Customer Requirements"
+msgstr "导入客户需求"
+
+#. module: unified_procurement
+#: model:ir.model,name:unified_procurement.model_product_matching_wizard
+msgid "Smart Product Matching Wizard"
+msgstr "智能产品匹配向导"
+
+#. module: unified_procurement
+#: model:ir.model.fields,field_description:unified_procurement.field_sale_order__po_ids
+msgid "Linked Purchase Orders"
+msgstr "关联采购订单"
+
+#. module: unified_procurement
+#: model:ir.model.fields,field_description:unified_procurement.field_purchase_order__sale_source_id
+msgid "Source Sale Order"
+msgstr "源销售订单"
+
+#. module: unified_procurement
+#: model:ir.model.fields,field_description:unified_procurement.field_sale_order__procurement_state
+msgid "Procurement Status"
+msgstr "采购状态"
+
+#. module: unified_procurement
+#: model:ir.model.fields.selection,name:unified_procurement.selection__sale_order__procurement_state__draft
+msgid "Draft"
+msgstr "草稿"
+
+#. module: unified_procurement
+#: model:ir.model.fields.selection,name:unified_procurement.selection__sale_order__procurement_state__matching
+msgid "Matching Products"
+msgstr "匹配产品中"
+
+#. module: unified_procurement
+#: model:ir.model.fields.selection,name:unified_procurement.selection__sale_order__procurement_state__to_split
+msgid "Ready to Purchase"
+msgstr "待采购"
+
+#. module: unified_procurement
+#: model:ir.model.fields.selection,name:unified_procurement.selection__sale_order__procurement_state__purchasing
+msgid "Purchasing"
+msgstr "采购中"
+
+#. module: unified_procurement
+#: model:ir.model.fields.selection,name:unified_procurement.selection__sale_order__procurement_state__partial
+msgid "Partially Purchased"
+msgstr "部分采购"
+
+#. module: unified_procurement
+#: model:ir.model.fields.selection,name:unified_procurement.selection__sale_order__procurement_state__done
+msgid "Purchased"
+msgstr "已采购"
+
+#. module: unified_procurement
+#: code:addons/unified_procurement/models/sale_order.py:0
+#, python-format
+msgid "Smart Product Matching"
+msgstr "智能产品匹配"
+
+#. module: unified_procurement
+#: code:addons/unified_procurement/models/sale_order.py:0
+#, python-format
+msgid "Generate Purchase Orders"
+msgstr "生成采购订单"
+
+#. module: unified_procurement
+#: model:ir.model.fields,field_description:unified_procurement.field_sale_order_line__original_description
+msgid "Original Description from Customer"
+msgstr "客户原始描述"
+
+#. module: unified_procurement
+#: model:ir.model.fields,field_description:unified_procurement.field_sale_order_line__original_specs
+msgid "Original Specs"
+msgstr "原始规格"
+
+#. module: unified_procurement
+#: model:ir.model.fields,field_description:unified_procurement.field_import_requirement_wizard__import_file
+msgid "Upload File"
+msgstr "上传文件"
+
+#. module: unified_procurement
+#: model:ir.model.fields,field_description:unified_procurement.field_import_requirement_wizard__filename
+msgid "Filename"
+msgstr "文件名"
+
+#. module: unified_procurement
+#: model:ir.model.fields,field_description:unified_procurement.field_import_requirement_wizard__paste_data
+msgid "Paste Data"
+msgstr "粘贴数据"
+
+#. module: unified_procurement
+#: model:ir.model.fields,field_description:unified_procurement.field_product_matching_wizard__sale_order_id
+msgid "Sale Order"
+msgstr "销售订单"

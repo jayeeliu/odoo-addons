@@ -1,0 +1,477 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* zehntech_product_image_import_from_url
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-03-24 07:16+0000\n"
+"PO-Revision-Date: 2025-03-24 15:32+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.5\n"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"\n"
+" %d products were not updated due to missing %s."
+msgstr ""
+"\n"
+"%d 個の製品は %s が不足しているため、更新されませんでした。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"\n"
+" %d products were not updated due to missing images."
+msgstr ""
+"\n"
+"画像が不足しているため、%d 個の商品は更新されませんでした。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "%d products were successfully updated."
+msgstr "%d 製品が正常に更新されました。"
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.Product_import_from
+msgid "<i class=\"fa fa-download\"/> Product Import Template"
+msgstr "<i class=\"fa fa-download\"/> 製品インポート テンプレート"
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.Product_import_from
+msgid "<span class=\"o_form_label\"><strong>Sample file:</strong></span>"
+msgstr ""
+"<span class=\"o_form_label\"><strong>サンプルファイル:</strong></span>"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/helpers.py:0
+msgid ""
+"An error occurred while fetching the image from the URL: %s. Please ensure "
+"the URL is correct."
+msgstr ""
+"URL %s から画像を取得中にエラーが発生しました。URL が正しいことを確認してく"
+"ださい。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"An error occurred while reading the file %s. Please ensure the file is "
+"valid and formatted correctly."
+msgstr ""
+"ファイル %s の読み取り中にエラーが発生しました。ファイルが有効であり、正しく"
+"フォーマットされていることを確認してください。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/helpers.py:0
+msgid ""
+"An unexpected error occurred while processing the file: %s. Please try "
+"again."
+msgstr ""
+"ファイルの処理中に予期しないエラーが発生しました: %s。もう一度お試しくださ"
+"い。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields.selection,name:zehntech_product_image_import_from_url.selection__product_import__file_type__csv
+msgid "CSV"
+msgstr ""
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.Product_import_from
+msgid "Cancel"
+msgstr "キャンセル"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_import__update_by
+msgid ""
+"Choose the field to identify products when updating: 'Internal Reference' "
+"or 'ID'."
+msgstr ""
+"更新時に製品を識別するフィールドを選択します:「内部参照」または「ID」。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields.selection,name:zehntech_product_image_import_from_url.selection__product_import__operation__create
+msgid "Create"
+msgstr "作成する"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__create_uid
+msgid "Created by"
+msgstr "作成者"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__create_date
+msgid "Created on"
+msgstr "作成日"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_import__file_name
+msgid "Displays the name of the uploaded file."
+msgstr "アップロードされたファイルの名前が表示されます。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Error reading the template file: %s"
+msgstr "テンプレート ファイルの読み取りエラー: %s"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Error with image for product %s"
+msgstr "製品 %s の画像にエラーがあります"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Error with image for product %s: %s"
+msgstr "製品 %s の画像にエラーがあります: %s"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_image_import.py:0
+msgid "Error with import image %s"
+msgstr "イメージ %s のインポートでエラーが発生しました"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields.selection,name:zehntech_product_image_import_from_url.selection__product_import__file_type__excel
+msgid "Excel"
+msgstr "エクセル"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/helpers.py:0
+msgid ""
+"Failed to fetch image from URL: %s. Please check the URL and try again."
+msgstr ""
+"URL %s から画像を取得できませんでした。URL を確認してもう一度お試しくださ"
+"い。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__file_name
+msgid "File name"
+msgstr "ファイル名"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/helpers.py:0
+msgid "File not found at path: %s. Please verify the file path and try again."
+msgstr ""
+"パス: %s にファイルが見つかりません。ファイル パスを確認して、もう一度お試し"
+"ください。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"File type mismatch. Please ensure the uploaded file matches the selected "
+"file type."
+msgstr ""
+"ファイルの種類はありません。アップロードしたファイルが選択したファイルの種類"
+"と一致していることを確認してください。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__id
+msgid "ID"
+msgstr ""
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields.selection,name:zehntech_product_image_import_from_url.selection__product_import__update_by__id
+msgid "Id"
+msgstr "ID"
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.Product_import_from
+msgid "Import"
+msgstr "輸入"
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.Product_import_from
+msgid "Import Products"
+msgstr "輸入製品"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields.selection,name:zehntech_product_image_import_from_url.selection__product_import__update_by__code
+msgid "Internal Reference"
+msgstr "内部基準"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/helpers.py:0
+msgid "Invalid image source. Please provide a valid URL or local file path."
+msgstr ""
+"無効な画像ソースです。有効な URL またはローカル ファイル パスを指定してくだ"
+"さい。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__write_uid
+msgid "Last Updated by"
+msgstr "最終更新者"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__write_date
+msgid "Last Updated on"
+msgstr "最終更新日"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__display_name
+msgid "Name"
+msgstr "表示名"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__operation
+msgid "Opreations"
+msgstr "運営"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please ensure your file contains a 'Product Name' column."
+msgstr "ファイルに「製品名」列が含まれていることを確認してください。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please select 'Internal Reference' or 'Id' for updating products."
+msgstr "製品を更新するには、「内部参照」または「ID」を選択してください。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please select a file type CSV or Excel"
+msgstr "ファイルの種類としてCSVまたはExcelを選択してください"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please select a file type and opreation"
+msgstr "ファイルの種類と操作を選択してください"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please select an operation Create or Update"
+msgstr "作成または更新の操作を選択してください"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please select update by Internal Reference or Id"
+msgstr "内部参照またはIDによる更新を選択してください"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please upload a CSV or Excel file!"
+msgstr "CSV または Excel ファイルをアップロードしてください!"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model,name:zehntech_product_image_import_from_url.model_product_template
+msgid "Product"
+msgstr "プロダクト"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_product__image_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_template__image_url
+msgid "Product Image URL"
+msgstr "画像URL"
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.view_Product_image_import
+msgid "Product Image Url"
+msgstr "製品画像のURL"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+#: model:ir.actions.act_window,name:zehntech_product_image_import_from_url.product_import_action
+#: model:ir.model,name:zehntech_product_image_import_from_url.model_product_import
+#: model:ir.ui.menu,name:zehntech_product_image_import_from_url.Product_import_menu
+msgid "Product Import"
+msgstr "製品の輸入"
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.Product_import_from
+msgid "Product Import Template"
+msgstr "製品インポートテンプレート"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Products imported successfully!"
+msgstr "製品は正常にインポートされました!"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Row %d: Product name is required. Please check your file."
+msgstr "行 %d: 製品名が必要です。ファイルを確認してください。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Row %d: The Internal Reference '%s' already exists."
+msgstr "行 %d: 内部参照 '%s' は既に存在します。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"Row %d: The product could not be found. Please check if the 'Id' is correct."
+msgstr ""
+"行 %d: 製品が見つかりませんでした。「Id」が正しいかどうかを確認してくださ"
+"い。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"Row %d: The product could not be found. Please check if the 'Internal "
+"Reference' is correct."
+msgstr ""
+"行 %d: 製品が見つかりませんでした。「内部参照」が正しいかどうかを確認してく"
+"ださい。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_import__operation
+msgid ""
+"Select 'Create' to add new products or 'Update' to modify existing ones."
+msgstr ""
+"新しい製品を追加するには「作成」を選択し、既存の製品を変更するには「更新」を"
+"選択します。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_import__file_type
+msgid "Select the file type: CSV or Excel."
+msgstr "ファイルの種類を選択します: CSV または Excel。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_product__image_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_template__image_url
+msgid ""
+"Stores the image URL or local file path. The system fetches the image from "
+"this path and updates the product image."
+msgstr ""
+"画像の URL またはローカル ファイル パスを保存します。システムはこのパスから"
+"イメージを取得し、製品イメージを更新します。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Success"
+msgstr "成功"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The 'Id' column is required for updating by Id."
+msgstr "ID による更新には「ID」列が必要です。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The 'Id' column is required for updating products."
+msgstr "製品を更新するには、「Id」列が必要です。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"The 'Internal Reference' column is required for updating by Internal "
+"Reference."
+msgstr "内部参照による更新には、「内部参照」列が必要です。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The 'Internal Reference' column is required for updating products."
+msgstr "製品を更新するには、「内部参照」列が必要です。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The 'Product Name' column is required for Creating product."
+msgstr "製品を作成するには、「製品名」列が必要です。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The file format is incorrect or corrupted. Please check your data."
+msgstr "ファイル形式が正しくないか破損しています。データを確認してください。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The file has no product data. Please add products and try again."
+msgstr ""
+"ファイルには製品データがありません。製品を追加してもう一度お試しください。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The uploaded file is empty. Please check and upload a valid file."
+msgstr ""
+"アップロードされたファイルは空です。有効なファイルを確認してアップロードして"
+"ください。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"The uploaded file is empty. Please upload a valid CSV or Excel file with "
+"data."
+msgstr ""
+"アップロードされたファイルは空です。データを含む有効な CSV または Excel ファ"
+"イルをアップロードしてください。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__file_type
+msgid "Type"
+msgstr "タイプ"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Unsupported file type. Please upload and select a CSV or Excel file."
+msgstr ""
+"サポートされていないファイルタイプです。CSV または Excel ファイルをアップ"
+"ロードして選択してください。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields.selection,name:zehntech_product_image_import_from_url.selection__product_import__operation__update
+msgid "Update"
+msgstr "アップデート"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__update_by
+msgid "Update by"
+msgstr "更新者"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_import__upload_file
+msgid "Upload a CSV or Excel file containing product details."
+msgstr "製品の詳細を含む CSV または Excel ファイルをアップロードします。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__upload_file
+msgid "Upload file"
+msgstr "ファイルをアップロードする"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Warning"
+msgstr "警告"

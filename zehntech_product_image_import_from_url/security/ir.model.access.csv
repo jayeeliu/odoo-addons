@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_create,perm_unlink,perm_write
+access_product_import_user,access.product.import.user,model_product_import,base.group_user,1,1,1,1
+
+

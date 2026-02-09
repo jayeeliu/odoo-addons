@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+
+<record id="Product_import_from" model="ir.ui.view">
+        <field name="name">Product.form</field>
+        <field name="model">product.import</field>
+        <field name="arch" type = "xml">
+        <form string = "Import Products">
+        <sheet>
+        <group>
+            <group>
+                 <field name="upload_file" filename="file_name"/>
+                        <span class="o_form_label"><strong>Sample file:</strong></span>
+                        <button type="object" name="action_download_template" class="btn btn-primary" string="Product Import Template">
+                            <i class="fa fa-download"></i> Product Import Template
+                        </button> 
+                 <field name="file_type"  widget="radio"/>
+            </group>
+            <group>
+            <field name="operation"  widget="radio"/>
+           
+                  <field name="update_by" widget = "radio" invisible="operation != 'update'" />
+          
+          
+            </group> 
+        </group>
+                <button name="action_import_products" type="object"  string="Import" class="btn-primary"/>
+                <button string="Cancel" class="btn-secondary" special="cancel"/>
+        </sheet>
+        </form>
+        </field>
+    </record>
+    <record id="product_import_action" model="ir.actions.act_window">
+    <field name="name">Product Import</field>
+    <field name="res_model">product.import</field> 
+    <field name="view_mode">form</field>
+    </record>
+    <!-- MenuItem -->
+    <menuitem
+        id="Product_import_menu"
+        name="Product Import"
+        parent = "sale.product_menu_catalog"
+        action = "product_import_action"/>
+</odoo>

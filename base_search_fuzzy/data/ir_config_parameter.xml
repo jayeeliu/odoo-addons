@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Default PostgreSQL trigram similarity threshold -->
+        <!-- Lower values return more results but may include less relevant matches -->
+        <!-- Default PostgreSQL value is 0.3, we use 0.15 for better fuzzy matching -->
+        <record id="config_trgm_similarity_threshold" model="ir.config_parameter">
+            <field name="key">base_search_fuzzy.similarity_threshold</field>
+            <field name="value">0.15</field>
+        </record>
+    </data>
+</odoo>

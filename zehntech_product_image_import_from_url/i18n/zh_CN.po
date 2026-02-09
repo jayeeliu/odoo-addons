@@ -1,0 +1,446 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* zehntech_product_image_import_from_url
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-03-24 07:16+0000\n"
+"PO-Revision-Date: 2025-03-24 15:32+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.5\n"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"\n"
+" %d products were not updated due to missing %s."
+msgstr ""
+"\n"
+"由于缺少 %s，%d 个产品未被更新。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"\n"
+" %d products were not updated due to missing images."
+msgstr ""
+"\n"
+"由于缺少图片，%d 个产品未被更新。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "%d products were successfully updated."
+msgstr "%d 个产品已成功更新。"
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.Product_import_from
+msgid "<i class=\"fa fa-download\"/> Product Import Template"
+msgstr "<i class=\"fa fa-download\"/> 产品导入模板"
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.Product_import_from
+msgid "<span class=\"o_form_label\"><strong>Sample file:</strong></span>"
+msgstr "<span class=\"o_form_label\"><strong>示例文件：</strong></span>"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/helpers.py:0
+msgid ""
+"An error occurred while fetching the image from the URL: %s. Please ensure "
+"the URL is correct."
+msgstr "从 URL 获取图片时发生错误：%s。请确认 URL 是否正确。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"An error occurred while reading the file %s. Please ensure the file is "
+"valid and formatted correctly."
+msgstr "读取文件 %s 时发生错误。请确保文件有效且通过格式正确。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/helpers.py:0
+msgid ""
+"An unexpected error occurred while processing the file: %s. Please try "
+"again."
+msgstr "处理文件 %s 时发生意外错误。请重试。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields.selection,name:zehntech_product_image_import_from_url.selection__product_import__file_type__csv
+msgid "CSV"
+msgstr "CSV"
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.Product_import_from
+msgid "Cancel"
+msgstr "取消"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_import__update_by
+msgid ""
+"Choose the field to identify products when updating: 'Internal Reference' "
+"or 'ID'."
+msgstr "选择更新时用于识别产品的字段：“内部参考”或“ID”。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields.selection,name:zehntech_product_image_import_from_url.selection__product_import__operation__create
+msgid "Create"
+msgstr "创建"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__create_uid
+msgid "Created by"
+msgstr "创建人"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__create_date
+msgid "Created on"
+msgstr "创建日期"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_import__file_name
+msgid "Displays the name of the uploaded file."
+msgstr "显示上传文件的名称。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Error reading the template file: %s"
+msgstr "读取模板文件出错：%s"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Error with image for product %s"
+msgstr "产品 %s 的图片出错"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Error with image for product %s: %s"
+msgstr "产品 %s 的图片出错：%s"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_image_import.py:0
+msgid "Error with import image %s"
+msgstr "导入图片 %s 出错"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields.selection,name:zehntech_product_image_import_from_url.selection__product_import__file_type__excel
+msgid "Excel"
+msgstr "Excel"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/helpers.py:0
+msgid ""
+"Failed to fetch image from URL: %s. Please check the URL and try again."
+msgstr "从 URL 获取图片失败：%s。请检查 URL 并重试。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__file_name
+msgid "File name"
+msgstr "文件名"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/helpers.py:0
+msgid "File not found at path: %s. Please verify the file path and try again."
+msgstr "在路径 %s 未找到文件。请验证文件路径并重试。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"File type mismatch. Please ensure the uploaded file matches the selected "
+"file type."
+msgstr "文件类型不匹配。请确保上传的文件与选择的文件类型一致。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__id
+msgid "ID"
+msgstr "ID"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields.selection,name:zehntech_product_image_import_from_url.selection__product_import__update_by__id
+msgid "Id"
+msgstr "Id"
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.Product_import_from
+msgid "Import"
+msgstr "导入"
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.Product_import_from
+msgid "Import Products"
+msgstr "导入产品"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields.selection,name:zehntech_product_image_import_from_url.selection__product_import__update_by__code
+msgid "Internal Reference"
+msgstr "内部参考"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/helpers.py:0
+msgid "Invalid image source. Please provide a valid URL or local file path."
+msgstr "无效的图片来源。请提供有效的 URL 或本地文件路径。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__write_uid
+msgid "Last Updated by"
+msgstr "最后更新人"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__write_date
+msgid "Last Updated on"
+msgstr "最后更新日期"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__display_name
+msgid "Name"
+msgstr "名称"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__operation
+msgid "Opreations"
+msgstr "操作"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please ensure your file contains a 'Product Name' column."
+msgstr "请确保文件包含“产品名称”列。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please select 'Internal Reference' or 'Id' for updating products."
+msgstr "请选择“内部参考”或“ID”来更新产品。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please select a file type CSV or Excel"
+msgstr "请选择文件类型 CSV 或 Excel"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please select a file type and opreation"
+msgstr "请选择文件类型和操作"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please select an operation Create or Update"
+msgstr "请选择新建或更新操作"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please select update by Internal Reference or Id"
+msgstr "请选择通过内部参考或 ID 更新"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Please upload a CSV or Excel file!"
+msgstr "请上传 CSV 或 Excel 文件！"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model,name:zehntech_product_image_import_from_url.model_product_template
+msgid "Product"
+msgstr "产品"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_product__image_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_template__image_url
+msgid "Product Image URL"
+msgstr "产品图片 URL"
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.view_Product_image_import
+msgid "Product Image Url"
+msgstr "产品图片 Url"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+#: model:ir.actions.act_window,name:zehntech_product_image_import_from_url.product_import_action
+#: model:ir.model,name:zehntech_product_image_import_from_url.model_product_import
+#: model:ir.ui.menu,name:zehntech_product_image_import_from_url.Product_import_menu
+msgid "Product Import"
+msgstr "产品导入"
+
+#. module: zehntech_product_image_import_from_url
+#: model_terms:ir.ui.view,arch_db:zehntech_product_image_import_from_url.Product_import_from
+msgid "Product Import Template"
+msgstr "产品导入模板"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Products imported successfully!"
+msgstr "产品导入成功！"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Row %d: Product name is required. Please check your file."
+msgstr "第 %d 行：需要产品名称。请检查您的文件。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Row %d: The Internal Reference '%s' already exists."
+msgstr "第 %d 行：内部参考 '%s' 已存在。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"Row %d: The product could not be found. Please check if the 'Id' is correct."
+msgstr "第 %d 行：找不到该产品。请检查 'Id' 是否正确。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"Row %d: The product could not be found. Please check if the 'Internal "
+"Reference' is correct."
+msgstr "第 %d 行：找不到该产品。请检查“内部参考”是否正确。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_import__operation
+msgid ""
+"Select 'Create' to add new products or 'Update' to modify existing ones."
+msgstr "选择“新建”以添加新产品，或者选择“更新”以修改现有产品。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_import__file_type
+msgid "Select the file type: CSV or Excel."
+msgstr "选择文件类型：CSV 或 Excel。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_product__image_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_template__image_url
+msgid ""
+"Stores the image URL or local file path. The system fetches the image from "
+"this path and updates the product image."
+msgstr "存储图片 URL 或本地文件路径。系统将从此路径获取图片并更新产品图片。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Success"
+msgstr "成功"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The 'Id' column is required for updating by Id."
+msgstr "通过 Id 更新需要“Id”列。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The 'Id' column is required for updating products."
+msgstr "更新产品需要“Id”列。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"The 'Internal Reference' column is required for updating by Internal "
+"Reference."
+msgstr "通过内部参考更新需要“内部参考”列。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The 'Internal Reference' column is required for updating products."
+msgstr "更新产品需要“内部参考”列。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The 'Product Name' column is required for Creating product."
+msgstr "创建产品需要“产品名称”列。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The file format is incorrect or corrupted. Please check your data."
+msgstr "文件格式不正确或已损坏。请检查您的数据。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The file has no product data. Please add products and try again."
+msgstr "文件没有产品数据。请添加产品并重试。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "The uploaded file is empty. Please check and upload a valid file."
+msgstr "上传的文件为空。请检查并上传有效文件。"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid ""
+"The uploaded file is empty. Please upload a valid CSV or Excel file with "
+"data."
+msgstr "上传的文件为空。请上传包含数据的有效 CSV 或 Excel 文件。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__file_type
+msgid "Type"
+msgstr "类型"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Unsupported file type. Please upload and select a CSV or Excel file."
+msgstr "不支持的文件类型。请上传并选择 CSV 或 Excel 文件。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields.selection,name:zehntech_product_image_import_from_url.selection__product_import__operation__update
+msgid "Update"
+msgstr "更新"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__update_by
+msgid "Update by"
+msgstr "更新方式"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,help:zehntech_product_image_import_from_url.field_product_import__upload_file
+msgid "Upload a CSV or Excel file containing product details."
+msgstr "上传包含产品详细信息的 CSV 或 Excel 文件。"
+
+#. module: zehntech_product_image_import_from_url
+#: model:ir.model.fields,field_description:zehntech_product_image_import_from_url.field_product_import__upload_file
+msgid "Upload file"
+msgstr "上传文件"
+
+#. module: zehntech_product_image_import_from_url
+#. odoo-python
+#: code:addons/zehntech_product_image_import_from_url/models/product_import.py:0
+msgid "Warning"
+msgstr "警告"
