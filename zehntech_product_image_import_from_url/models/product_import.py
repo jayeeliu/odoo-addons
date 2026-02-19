@@ -32,7 +32,6 @@ class ImportProduct(models.TransientModel):
     upload_file = fields.Binary(
         string="Upload file",
         attachment=True,
-        placeholder="Upload file",
         help="Upload a CSV or Excel file containing product details."
     )
     file_name = fields.Char(
